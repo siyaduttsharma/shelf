@@ -1,0 +1,37 @@
+[
+ {
+  "title": "Klara and the Sun",
+  "creator": "Kazuo Ishiguro",
+  "type": "book",
+  "status": "reading",
+  "note": "AI narrator; gentle like Her."
+ },
+ {
+  "title": "The Mountain in the Sea",
+  "creator": "Ray Nayler",
+  "type": "book",
+  "status": "to-read",
+  "note": "Octopus language \u2014 Arrival vibes."
+ },
+ {
+  "title": "Situational Awareness",
+  "creator": "Leopold Aschenbrenner",
+  "type": "article",
+  "status": "to-read",
+  "note": "Long AI forecast essay."
+ },
+ {
+  "title": "Tomorrow, and Tomorrow, and Tomorrow",
+  "creator": "Gabrielle Zevin",
+  "type": "book",
+  "status": "finished",
+  "note": "Loved it."
+ },
+ {
+  "title": "The Overstory",
+  "creator": "Richard Powers",
+  "type": "book",
+  "status": "to-read",
+  "note": "Trees. Slow. For winter."
+ }
+]

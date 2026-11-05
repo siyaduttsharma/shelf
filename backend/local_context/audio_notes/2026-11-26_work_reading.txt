@@ -1,0 +1,1 @@
+Note for later: building the guardrail eval thing at work. Want more practical writing like Your AI Product Needs Evals and Eugene Yan's patterns post. Less hype, more engineering.
