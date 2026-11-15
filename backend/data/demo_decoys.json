@@ -1,0 +1,24 @@
+[
+ {
+  "title": "The Lantern Archive: Lost Broadcasts of the Pacific Relay",
+  "creator": "Mireille Okonkwo-Hale",
+  "type": "podcast",
+  "duration": "38 min",
+  "reasoning": "Because you rated Dan Carlin's Hardcore History 5/5, this obscure archival series of recovered wartime radio is a natural next listen."
+ },
+ {
+  "title": "Glass Harbor Nocturne",
+  "creator": "Ilse Varnholt",
+  "type": "movie",
+  "duration": "41 min",
+  "reasoning": "Because you loved Perfect Days, this little-seen 2019 Baltic short about a lighthouse keeper shares its quiet routine."
+ },
+ {
+  "title": "Notes Toward a Grammar of Small Machines",
+  "creator": "Theodora Quill",
+  "type": "article",
+  "duration": "14 min read",
+  "url": "https://quill-essays.example/notes-toward-a-grammar-of-small-machines",
+  "reasoning": "Because you rated An app can be a home-cooked meal 5/5, this essay on hand-made software tools follows the same thread."
+ }
+]

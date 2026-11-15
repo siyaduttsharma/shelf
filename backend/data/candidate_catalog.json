@@ -1,0 +1,444 @@
+[
+ {
+  "title": "Stalker",
+  "creator": "Andrei Tarkovsky",
+  "type": "movie",
+  "duration": "161 min",
+  "tags": "slow philosophical sci-fi zone mystery atmosphere annihilation",
+  "hook": "eerie, meditative sense of a forbidden zone",
+  "pitch": "Tarkovsky's Zone is the patient ancestor of the Shimmer."
+ },
+ {
+  "title": "Solaris",
+  "creator": "Andrei Tarkovsky",
+  "type": "movie",
+  "duration": "167 min",
+  "tags": "sci-fi grief memory ocean planet contemplative",
+  "hook": "grief-soaked science fiction",
+  "pitch": "A space station haunted by memory rather than monsters."
+ },
+ {
+  "title": "Gattaca",
+  "creator": "Andrew Niccol",
+  "type": "movie",
+  "duration": "106 min",
+  "tags": "sci-fi genetics identity ambition retro-futurist",
+  "hook": "clean, humane science fiction",
+  "pitch": "Elegant retro-futurism about ambition beating destiny."
+ },
+ {
+  "title": "Primer",
+  "creator": "Shane Carruth",
+  "type": "movie",
+  "duration": "77 min",
+  "tags": "time travel engineers puzzle low budget mind-bending",
+  "hook": "puzzle-box treatment of time",
+  "pitch": "A garage-built time-travel puzzle that rewards rewatching."
+ },
+ {
+  "title": "Moon",
+  "creator": "Duncan Jones",
+  "type": "movie",
+  "duration": "97 min",
+  "tags": "sci-fi isolation identity AI companion lonely",
+  "hook": "lonely, intimate science fiction",
+  "pitch": "A one-man lunar mystery with a surprisingly tender AI."
+ },
+ {
+  "title": "Coherence",
+  "creator": "James Ward Byrkit",
+  "type": "movie",
+  "duration": "89 min",
+  "tags": "dinner party parallel realities mind-bending thriller",
+  "hook": "reality-bending tension",
+  "pitch": "A dinner party fractures across realities on a shoestring budget."
+ },
+ {
+  "title": "After Yang",
+  "creator": "Kogonada",
+  "type": "movie",
+  "duration": "96 min",
+  "tags": "quiet sci-fi android memory family grief gentle",
+  "hook": "gentle, contemplative framing",
+  "pitch": "Kogonada's follow-up to Columbus: memory, grief, an android's archive."
+ },
+ {
+  "title": "Burning",
+  "creator": "Lee Chang-dong",
+  "type": "movie",
+  "duration": "148 min",
+  "tags": "korean mystery class tension slow burn",
+  "hook": "simmering class tension",
+  "pitch": "A slow-burn Korean mystery that rhymes with Parasite's class anger."
+ },
+ {
+  "title": "Yi Yi",
+  "creator": "Edward Yang",
+  "type": "movie",
+  "duration": "173 min",
+  "tags": "taiwanese family life quiet humane",
+  "hook": "patient attention to everyday life",
+  "pitch": "Three hours of a Taipei family that feels like living a year."
+ },
+ {
+  "title": "Chungking Express",
+  "creator": "Wong Kar-wai",
+  "type": "movie",
+  "duration": "102 min",
+  "tags": "hong kong romance longing neon wong kar-wai",
+  "hook": "longing and lush mood",
+  "pitch": "Wong Kar-wai's breezier, neon-lit take on missed connections."
+ },
+ {
+  "title": "Tokyo Story",
+  "creator": "Yasujirō Ozu",
+  "type": "movie",
+  "duration": "136 min",
+  "tags": "japanese family quiet classic aging",
+  "hook": "quiet, observational tenderness",
+  "pitch": "Ozu's quiet masterpiece about parents and distance."
+ },
+ {
+  "title": "Paris, Texas",
+  "creator": "Wim Wenders",
+  "type": "movie",
+  "duration": "145 min",
+  "tags": "road movie americana loneliness wenders",
+  "hook": "Wenders' wandering melancholy",
+  "pitch": "Wenders before Perfect Days: a desert, a peep-show booth, a confession."
+ },
+ {
+  "title": "Incendies",
+  "creator": "Denis Villeneuve",
+  "type": "movie",
+  "duration": "131 min",
+  "tags": "villeneuve drama mystery family war",
+  "hook": "Villeneuve's controlled devastation",
+  "pitch": "Early Villeneuve, a mystery that lands like a hammer."
+ },
+ {
+  "title": "La Jetée",
+  "creator": "Chris Marker",
+  "type": "movie",
+  "duration": "28 min",
+  "tags": "short film time travel memory still photographs experimental",
+  "hook": "memory-as-time-travel structure",
+  "pitch": "A 28-minute photo-roman about memory and time travel."
+ },
+ {
+  "title": "World of Tomorrow",
+  "creator": "Don Hertzfeldt",
+  "type": "movie",
+  "duration": "17 min",
+  "tags": "short animated sci-fi memory clones funny sad",
+  "hook": "bittersweet sci-fi about memory",
+  "pitch": "17 minutes of stick-figure sci-fi that is funny and devastating."
+ },
+ {
+  "title": "Sherlock Jr.",
+  "creator": "Buster Keaton",
+  "type": "movie",
+  "duration": "44 min",
+  "tags": "silent comedy classic short film-within-film",
+  "hook": "playful formal invention",
+  "pitch": "Keaton walks into a movie screen; 44 minutes of pure invention."
+ },
+ {
+  "title": "Twenty Thousand Hertz",
+  "creator": "Dallas Taylor",
+  "type": "podcast",
+  "duration": "25 min",
+  "tags": "sound design stories audio 99% invisible",
+  "hook": "obsession with how designed things work",
+  "pitch": "Short episodes on the stories behind iconic sounds."
+ },
+ {
+  "title": "Cautionary Tales with Tim Harford",
+  "creator": "Pushkin Industries",
+  "type": "podcast",
+  "duration": "40 min",
+  "tags": "stories of failure history economics lessons",
+  "hook": "narrative nonfiction with a lesson",
+  "pitch": "Gripping stories of disasters and what they teach."
+ },
+ {
+  "title": "Lateral with Tom Scott",
+  "creator": "Tom Scott",
+  "type": "podcast",
+  "duration": "45 min",
+  "tags": "lateral thinking puzzles quiz trivia comedy",
+  "hook": "curious, playful problem solving",
+  "pitch": "A panel game of lateral-thinking puzzles."
+ },
+ {
+  "title": "Search Engine",
+  "creator": "PJ Vogt",
+  "type": "podcast",
+  "duration": "40 min",
+  "tags": "internet curiosity questions reply all pj vogt",
+  "hook": "Reply All-style internet curiosity",
+  "pitch": "PJ Vogt (of Reply All) answers questions you can't Google."
+ },
+ {
+  "title": "Fall of Civilizations",
+  "creator": "Paul Cooper",
+  "type": "podcast",
+  "duration": "150 min",
+  "tags": "history collapse civilizations long immersive",
+  "hook": "deep-history immersion",
+  "pitch": "Immersive, cinematic history of collapsed civilizations."
+ },
+ {
+  "title": "No Such Thing As A Fish",
+  "creator": "No Such Thing As A Fish",
+  "type": "podcast",
+  "duration": "45 min",
+  "tags": "trivia facts comedy qi weekly",
+  "hook": "delight in strange true facts",
+  "pitch": "The QI elves share their favorite facts of the week."
+ },
+ {
+  "title": "The Memory Palace",
+  "creator": "Nate DiMeo",
+  "type": "podcast",
+  "duration": "15 min",
+  "tags": "short history vignettes beautiful narration",
+  "hook": "short, beautifully crafted history",
+  "pitch": "Tiny, gorgeous history vignettes, often under 15 minutes."
+ },
+ {
+  "title": "Imaginary Worlds",
+  "creator": "Eric Molinsky",
+  "type": "podcast",
+  "duration": "30 min",
+  "tags": "sci-fi fantasy worldbuilding culture",
+  "hook": "love of how fictional worlds are built",
+  "pitch": "Why we create sci-fi and fantasy worlds, and why we suspend disbelief."
+ },
+ {
+  "title": "The Cognitive Revolution",
+  "creator": "Turpentine",
+  "type": "podcast",
+  "duration": "90 min",
+  "tags": "AI interviews builders research",
+  "hook": "in-depth AI engineering conversations",
+  "pitch": "Long interviews with the people building AI."
+ },
+ {
+  "title": "Practical AI",
+  "creator": "Practical AI LLC",
+  "type": "podcast",
+  "duration": "45 min",
+  "tags": "ai engineering practical machine learning",
+  "hook": "practical, applied AI focus",
+  "pitch": "Grounded conversations about shipping AI in production."
+ },
+ {
+  "title": "Heavyweight",
+  "creator": "Jonathan Goldstein",
+  "type": "podcast",
+  "duration": "35 min",
+  "tags": "personal stories regret humor",
+  "hook": "humane, funny storytelling",
+  "pitch": "Jonathan Goldstein helps people revisit a moment they regret."
+ },
+ {
+  "title": "Slow Burn",
+  "creator": "Slate Podcasts",
+  "type": "podcast",
+  "duration": "40 min",
+  "tags": "political history deep dive narrative scandal",
+  "hook": "narrative deep dives into recent history",
+  "pitch": "Season-long dives into scandals you think you remember."
+ },
+ {
+  "title": "The Scaling Hypothesis",
+  "creator": "Gwern Branwen",
+  "type": "article",
+  "duration": "60 min read",
+  "url": "https://gwern.net/scaling-hypothesis",
+  "tags": "ai scaling gpt-3 essay",
+  "hook": "big-picture AI thinking",
+  "pitch": "The definitive essay on why scale kept working."
+ },
+ {
+  "title": "Building effective agents",
+  "creator": "Anthropic",
+  "type": "article",
+  "duration": "20 min read",
+  "url": "https://www.anthropic.com/research/building-effective-agents",
+  "tags": "agents workflows llm architecture",
+  "hook": "practical agent-architecture guidance",
+  "pitch": "Workflows vs agents, from people who ship them."
+ },
+ {
+  "title": "Do Things That Don't Scale",
+  "creator": "Paul Graham",
+  "type": "article",
+  "duration": "15 min read",
+  "url": "http://paulgraham.com/ds.html",
+  "tags": "startups advice essay",
+  "hook": "crisp founder-essay style",
+  "pitch": "Classic advice on doing unscalable things early."
+ },
+ {
+  "title": "Haunted by Data",
+  "creator": "Maciej Cegłowski",
+  "type": "article",
+  "duration": "20 min read",
+  "url": "https://idlewords.com/talks/haunted_by_data.htm",
+  "tags": "data privacy talk essay",
+  "hook": "sharp, funny tech criticism",
+  "pitch": "Data as toxic waste: a funny, sharp talk."
+ },
+ {
+  "title": "Learnable Programming",
+  "creator": "Bret Victor",
+  "type": "article",
+  "duration": "40 min read",
+  "url": "http://worrydream.com/LearnableProgramming/",
+  "tags": "programming environments design interactive",
+  "hook": "visual, first-principles explanation",
+  "pitch": "A visual manifesto for programming environments."
+ },
+ {
+  "title": "Prompt injection: What's the worst that can happen?",
+  "creator": "Simon Willison",
+  "type": "article",
+  "duration": "12 min read",
+  "url": "https://simonwillison.net/2023/Apr/14/worst-that-can-happen/",
+  "tags": "llm security prompt injection agents",
+  "hook": "practical LLM-engineering clarity",
+  "pitch": "Why tool-using agents make prompt injection dangerous."
+ },
+ {
+  "title": "The AI Revolution: The Road to Superintelligence",
+  "creator": "Tim Urban",
+  "type": "article",
+  "duration": "35 min read",
+  "url": "https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html",
+  "tags": "ai superintelligence long explainer stick figures",
+  "hook": "big-picture AI explainer",
+  "pitch": "Wait But Why's classic long-form AI explainer."
+ },
+ {
+  "title": "What Is Code?",
+  "creator": "Paul Ford",
+  "type": "article",
+  "duration": "90 min read",
+  "url": "https://www.bloomberg.com/graphics/2015-paul-ford-what-is-code/",
+  "tags": "programming explainer long interactive",
+  "hook": "long-form explanation of software",
+  "pitch": "An entire magazine issue explaining software."
+ },
+ {
+  "title": "Is High Quality Software Worth the Cost?",
+  "creator": "Martin Fowler",
+  "type": "article",
+  "duration": "15 min read",
+  "url": "https://martinfowler.com/articles/is-quality-worth-cost.html",
+  "tags": "software quality engineering cruft",
+  "hook": "pragmatic engineering argument",
+  "pitch": "Why internal quality makes software cheaper."
+ },
+ {
+  "title": "The Case for Reparations",
+  "creator": "Ta-Nehisi Coates",
+  "type": "article",
+  "duration": "60 min read",
+  "url": "https://www.theatlantic.com/magazine/archive/2014/06/the-case-for-reparations/361631/",
+  "tags": "history essay housing america",
+  "hook": "landmark long-form reporting",
+  "pitch": "A landmark essay on housing policy and history."
+ },
+ {
+  "title": "Hera Pheri",
+  "creator": "Priyadarshan",
+  "type": "movie",
+  "duration": "156 min",
+  "tags": "bollywood hindi indian comedy silly fun light easy breezy one time watch slapstick masala cult comedy of errors with Paresh Rawal as Baburao",
+  "hook": "cult comedy of errors with Paresh Rawal as Baburao",
+  "pitch": "A cult comedy of errors about three broke men and a ransom call."
+ },
+ {
+  "title": "Andaz Apna Apna",
+  "creator": "Rajkumar Santoshi",
+  "type": "movie",
+  "duration": "160 min",
+  "tags": "bollywood hindi indian comedy silly fun light easy breezy one time watch slapstick masala cult slapstick with Aamir Khan and Salman Khan",
+  "hook": "cult slapstick with Aamir Khan and Salman Khan",
+  "pitch": "Two slackers chase an heiress in Bollywood's most quotable cult comedy."
+ },
+ {
+  "title": "Dhamaal",
+  "creator": "Indra Kumar",
+  "type": "movie",
+  "duration": "137 min",
+  "tags": "bollywood hindi indian comedy silly fun light easy breezy one time watch slapstick masala treasure-hunt chaos and pure silliness",
+  "hook": "treasure-hunt chaos and pure silliness",
+  "pitch": "Four bumbling friends race across India for buried loot."
+ },
+ {
+  "title": "Golmaal: Fun Unlimited",
+  "creator": "Rohit Shetty",
+  "type": "movie",
+  "duration": "150 min",
+  "tags": "bollywood hindi indian comedy silly fun light easy breezy one time watch slapstick masala loud, goofy ensemble con comedy",
+  "hook": "loud, goofy ensemble con comedy",
+  "pitch": "Four con men fake blindness to hide out with an old couple."
+ },
+ {
+  "title": "Welcome",
+  "creator": "Anees Bazmee",
+  "type": "movie",
+  "duration": "159 min",
+  "tags": "bollywood hindi indian comedy silly fun light easy breezy one time watch slapstick masala gangster farce, Uday bhai and Majnu bhai",
+  "hook": "gangster farce, Uday bhai and Majnu bhai",
+  "pitch": "Two dons try to marry their sister into a respectable family."
+ },
+ {
+  "title": "Bheja Fry",
+  "creator": "Sagar Ballary",
+  "type": "movie",
+  "duration": "101 min",
+  "tags": "bollywood hindi indian comedy silly fun light easy breezy one time watch slapstick masala one-location comedy of a hopelessly earnest guest",
+  "hook": "one-location comedy of a hopelessly earnest guest",
+  "pitch": "A short, sharp comedy about the worst possible dinner guest."
+ },
+ {
+  "title": "Delhi Belly",
+  "creator": "Abhinay Deo",
+  "type": "movie",
+  "duration": "103 min",
+  "tags": "bollywood hindi indian comedy silly fun light easy breezy one time watch slapstick masala irreverent caper comedy",
+  "hook": "irreverent caper comedy",
+  "pitch": "Three roommates, a smuggled package and a very bad stomach."
+ },
+ {
+  "title": "Chupke Chupke",
+  "creator": "Hrishikesh Mukherjee",
+  "type": "movie",
+  "duration": "146 min",
+  "tags": "bollywood hindi indian comedy silly fun light easy breezy one time watch slapstick masala gentle classic prank comedy",
+  "hook": "gentle classic prank comedy",
+  "pitch": "A professor poses as a driver to prank his new in-laws."
+ },
+ {
+  "title": "Munna Bhai M.B.B.S.",
+  "creator": "Rajkumar Hirani",
+  "type": "movie",
+  "duration": "156 min",
+  "tags": "bollywood hindi indian comedy silly fun light easy breezy one time watch slapstick masala warm-hearted gangster comedy",
+  "hook": "warm-hearted gangster comedy",
+  "pitch": "A Mumbai gangster enrols in medical school with a hug-first philosophy."
+ },
+ {
+  "title": "Fukrey",
+  "creator": "Mrighdeep Singh Lamba",
+  "type": "movie",
+  "duration": "139 min",
+  "tags": "bollywood hindi indian comedy silly fun light easy breezy one time watch slapstick masala slacker comedy with Bholi Punjaban",
+  "hook": "slacker comedy with Bholi Punjaban",
+  "pitch": "Four Delhi slackers try to fund college with a lottery dream."
+ }
+]
