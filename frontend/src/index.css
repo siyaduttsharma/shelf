@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply bg-canvas text-plum antialiased; }
+  body { @apply font-sans; font-feature-settings: "ss01", "cv11"; }
+  ::selection { @apply bg-rust/20; }
+}
+
+@layer components {
+  .card { @apply bg-linen border border-hairline; }
+  .label { @apply font-mono text-[10.5px] uppercase tracking-[0.14em] text-plum/60; }
+  .rule { @apply border-t border-hairline; }
+  .btn-ink {
+    @apply bg-plum text-linen font-sans text-sm px-4 py-2 transition-colors
+      hover:bg-plum-soft disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .link-rust { @apply text-rust underline decoration-rust/40 underline-offset-4 hover:decoration-rust; }
+  .tab { @apply font-mono text-[11px] uppercase tracking-[0.12em] pb-1 border-b transition-colors; }
+}
+
+.scroll-quiet { scrollbar-width: thin; scrollbar-color: #BDC8B9 transparent; }
